@@ -62,7 +62,11 @@ Correct Forma for timestamp diel:
 
 ```javascript
 Status Code: 404 Not Found
-msg: "Vehicle Doesn't exists"
+msg:
+
+{
+  "detail": "Vehicle Doesn't exists"
+}
 ```
 
 ***
