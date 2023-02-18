@@ -84,11 +84,11 @@ msg:
 ```
 
 ***
-If you will try to send other field into the body
+**If you will try to send other field into the body**
 
 ```javascript
 
-Incorrect Body
+**Incorrect Body**
 {
 "patent": "KZY447",
 "comment": "Exceso de velocidad",
@@ -106,6 +106,20 @@ Status Code: 404 Not Found
   "type": "value_error.extra"
 }]
 ```
+***
+**if you send a limit max_length in patent value**
 
+```javascript
+Status Code: 404 Not Found
+
+[{
+  "loc": ["patent"],
+  "msg": "ensure this value has at most 10 characters",
+  "type": "value_error.any_str.max_length",
+  "ctx": {
+    "limit_value": 10
+  }
+}]
+```
 
 
