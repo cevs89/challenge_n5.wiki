@@ -8,14 +8,14 @@ URL: `URL_BASE + "/api/v1/infraction/"`
 
 Method: `POST`
 
-### Header:
+## Header:
 
 ```javascript
 Content-Type: application/json
 Authorization: Bearer token_officer_access
 ```
 
-### Body Example:
+## Body Example:
 ```javascript
 {
 "patent": "KZY447",
@@ -24,7 +24,7 @@ Authorization: Bearer token_officer_access
 }
 ```
 
-### Validate Fields:
+## Validate Fields:
 
 | Field      | type data       |maxlength  | Required  |
 | -----------|-----------------|-----------|-----------|
@@ -32,10 +32,14 @@ Authorization: Bearer token_officer_access
 | comment    | Text            | NA        | YES       |
 | timestamp  | Datetime        | NA        | YES       |
 
+Correct Forma for timestamp diel:
 
-### Response:
+`2023-02-17 15:30`
 
-**Success**
+
+## Response:
+
+### Success
 
 ```javascript
 200 OK
@@ -52,5 +56,52 @@ Authorization: Bearer token_officer_access
 ```
 ***
 
-**Errors**
+### Errors
+
+**If patent doesn't exists**
+
+```javascript
+Status Code: 404 Not Found
+msg: "Vehicle Doesn't exists"
+```
+
+***
+**If timestamp doesn't have the correct format:**
+
+```javascript
+Status Code: 404 Not Found
+msg:
+
+[{
+  "loc": ["timestamp"],
+  "msg": "invalid datetime format",
+  "type": "value_error.datetime"
+}]
+```
+
+***
+If you will try to send other field into the body
+
+```javascript
+
+Incorrect Body
+{
+"patent": "KZY447",
+"comment": "Exceso de velocidad",
+"timestamp": "2023-02-17 15:30",
+"others": "ddd"
+}
+```
+
+```javascript
+
+Status Code: 404 Not Found
+[{
+  "loc": ["others"],
+  "msg": "extra fields not permitted",
+  "type": "value_error.extra"
+}]
+```
+
+
 
