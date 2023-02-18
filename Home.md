@@ -23,9 +23,9 @@ You has to will create a Vehicle register and make relations with Person.
 
 You has to will create a Officer register.
 
-When you created a officer, the sytems will create auto a token access that you need for authentications requets
-> you can create it in: `/admin/apps_api/personofficer/`
+**When you did create a officer, the system will create auto a token access that you need for the authentication requests**
 
+> you can create it in: `/admin/apps_api/personofficer/`
 
 ***
 
