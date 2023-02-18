@@ -2,7 +2,7 @@
 
 Endpoint [Obtain Token](https://github.com/cevs89/challenge_n5/wiki/Obtain-Token)
 
-Endpoint [Upload Infraction (cargar_infraccion)](https://gist.github.com/cevs89/6e76b7d54a05eab4a6b5aca16a4769c3)
+Endpoint [Upload Infraction (cargar_infraccion)](https://github.com/cevs89/challenge_n5/wiki/Upload-Infraction)
 
 Endpoint [Report Infraction by Person (generar_informe)](https://gist.github.com/cevs89/b16fd79ca11e61cd906d2c88a9263bc6)
 
