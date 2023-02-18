@@ -1,6 +1,6 @@
 # Endpoint Available
 
-Endpoint [Obtain Token](https://gist.github.com/cevs89/c93d27d48208c97bba698fea271057d0)
+Endpoint [Obtain Token](https://github.com/cevs89/challenge_n5/wiki/Obtain-Token)
 
 Endpoint [Upload Infraction (cargar_infraccion)](https://gist.github.com/cevs89/6e76b7d54a05eab4a6b5aca16a4769c3)
 
