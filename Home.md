@@ -6,6 +6,26 @@ Endpoint [Upload Infraction (cargar_infraccion)](https://gist.github.com/cevs89/
 
 Endpoint [Report Infraction by Person (generar_informe)](https://gist.github.com/cevs89/b16fd79ca11e61cd906d2c88a9263bc6)
 
+***
+# Initial requirements [IMPORTANT]
+### 1.- Create a Person
+You has to will create a Person register.
+
+> You can create it in: `/admin/apps_api/personcitizen/`
+
+### 2.- Create a Vehicle
+
+You has to will create a Vehicle register and make relations with Person.
+
+> You can create it in: `/admin/apps_api/vehicle/`
+
+### 3.- Create a Officer
+
+You has to will create a Officer register.
+
+When you created a officer, the sytems will create auto a token access that you need for authentications requets
+> you can create it in: `/admin/apps_api/personofficer/`
+
 
 ***
 
