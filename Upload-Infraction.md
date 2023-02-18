@@ -114,10 +114,10 @@ Status Code: 404 Not Found
 
 [{
   "loc": ["patent"],
-  "msg": "ensure this value has at most 10 characters",
+  "msg": "ensure this value has at most 60 characters",
   "type": "value_error.any_str.max_length",
   "ctx": {
-    "limit_value": 10
+    "limit_value": 60
   }
 }]
 ```
