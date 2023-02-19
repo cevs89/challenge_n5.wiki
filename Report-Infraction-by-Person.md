@@ -57,7 +57,8 @@ Authorization: AllowAny
 **If sent an incorrect email**
 
 ```javascript
-/api/v1/report/infraction/3333
+Request: "/api/v1/report/infraction/3333"
+
 Status Code: 404 Not Found
 msg:
 [{
