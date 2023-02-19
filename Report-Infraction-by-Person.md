@@ -29,6 +29,7 @@ Authorization: AllowAny
 ```javascript
 200 OK
 [{
+  "id": 2,
   "patent": "KZY447",
   "brand": "Volkswagen",
   "color": "Gris",
@@ -38,6 +39,7 @@ Authorization: AllowAny
   "timestamp": "2023-02-17 20:30",
   "comment": "Exceso de velocidad"
 }, {
+  "id": 23,
   "patent": "KZY447",
   "brand": "Volkswagen",
   "color": "Gris",
